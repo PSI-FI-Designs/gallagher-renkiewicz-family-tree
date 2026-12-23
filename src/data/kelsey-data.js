@@ -98,7 +98,8 @@ export const kelseyConfig = {
           },
           "sources": [
             "U.S. Marine Corps Korean War Casualty & Service Records",
-            "Connecticut & family records"
+            "Connecticut & family records",
+            "Reclaim The Records, Connecticut Marriage Index: \"NORMAN RENKIEWICZ\" & \"CAROLE BOUCHER\", 15 Jun 1957, Meriden"
           ],
           "marriage": "15 June 1957 · Meriden, New Haven, Connecticut"
         },
@@ -185,7 +186,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Connecticut Marriage Index (21 Jun 1933, Meriden)",
-            "Find a Grave (Saint Stanislaus Cemetery, Meriden)"
+            "Find a Grave (Saint Stanislaus Cemetery, Meriden)",
+            "Reclaim The Records, Connecticut Death Index: \"HAROLD BOUCHER\", 15 Sep 1981, Meriden"
           ]
         },
         "josephine-michalska": {
@@ -252,7 +254,8 @@ export const kelseyConfig = {
           "sources": [
             "Cemetery & Connecticut family records",
             "Connecticut Death Index, 1949-2012",
-            "U.S., Find a Grave® Index, 1600s-Current"
+            "U.S., Find a Grave® Index, 1600s-Current",
+            "Reclaim The Records, Connecticut Death Index: \"CATHERINE RENKIEWICZ\", 9 Mar 1949, Meriden"
           ],
           "birth": "1871 · Poland",
           "burial": "Meriden, New Haven County, Connecticut",
@@ -328,7 +331,8 @@ export const kelseyConfig = {
             "Connecticut Marriage Index (30 May 1909, Meriden)",
             "Social Security Death Index (Dec 1971)",
             "Find a Grave (Saint John Cemetery, Wallingford)",
-            "Massachusetts, U.S., Birth Records, 1840-1915"
+            "Massachusetts, U.S., Birth Records, 1840-1915",
+            "Reclaim The Records, Connecticut Death Index: \"ADOLP BOUCHER\", 5 Dec 1971, Bridgeport"
           ]
         },
         "mabel-dontigney": {
@@ -354,7 +358,8 @@ export const kelseyConfig = {
           "sources": [
             "Connecticut Marriage Index (30 May 1909, Meriden)",
             "1900 U.S. Census (Meriden, CT)",
-            "Find a Grave (Saint John Cemetery, Wallingford)"
+            "Find a Grave (Saint John Cemetery, Wallingford)",
+            "Reclaim The Records, Connecticut Death Index: \"MABEL BOUCHER\", 1 Jan 1953, Meriden"
           ],
           "timeline": [
             {
@@ -421,7 +426,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "1900 U.S. Census (Meriden, CT)",
-            "Find a Grave (Saint Laurent Cemetery, Meriden)"
+            "Find a Grave (Saint Laurent Cemetery, Meriden)",
+            "Reclaim The Records, Connecticut Death Index: \"FRANK DONTIGNEY\", 14 Jul 1911, Meriden"
           ],
           "fatherId": "francois-philippe-lucas-dit-dontigny",
           "motherId": "marie-anne-lamotte",
@@ -520,7 +526,8 @@ export const kelseyConfig = {
           "sources": [
             "Connecticut Marriage Index (5 Nov 1902, Meriden)",
             "U.S. Census & family records",
-            "Web: Connecticut, U.S., Marriage Records, 1897-1968"
+            "Web: Connecticut, U.S., Marriage Records, 1897-1968",
+            "Reclaim The Records, Connecticut Death Index: \"EVA MICHALSKI\", 17 Jun 1951, Meriden"
           ]
         },
         "josephus-duszlak": {
@@ -1352,7 +1359,8 @@ export const kelseyConfig = {
           ],
           "sources": [
             "Find a Grave (Evergreen Cemetery, Caribou, ME)",
-            "Daughter Louisa's memorial #121817738"
+            "Daughter Louisa's memorial #121817738",
+            "Maine death certificate (19 Oct 1905, Limestone), as quoted on Find a Grave memorial #120174437"
           ],
           "fatherId": "john-demerchant",
           "motherId": "levina-louise-jenson"
@@ -1439,7 +1447,8 @@ export const kelseyConfig = {
           "sources": [
             "Find a Grave (Pine Grove Cemetery, Middletown, CT)",
             "Daughter Velma's 1998 Hartford Courant obituary",
-            "Maine, U.S., Birth Records, 1715-1922"
+            "Maine, U.S., Birth Records, 1715-1922",
+            "Reclaim The Records, Connecticut Death Index: \"ROY FITZSIMMONS\", 4 Dec 1967, Middletown"
           ]
         },
         "adelaide-adams": {
@@ -1867,19 +1876,23 @@ export const kelseyConfig = {
           "generationLabel": "4× Great-grandparents",
           "relationLabel": "4× Great-grandparents · Father's Side (Gallagher / Bowe)",
           "living": false,
-          "confidence": "hint",
+          "confidence": "published",
           "years": "1792 – 1867",
           "datesLine": "1792 – 1867",
           "shortPlace": "Sunbury County, Canada",
           "birth": "1792 · Sunbury County, New Brunswick, Canada",
           "death": "4 September 1867 · Wicklow, Carleton County, New Brunswick, Canada",
           "bio": [
-            "John DeMerchant was born 1792 · Sunbury County, New Brunswick, Canada and died 4 September 1867 · Wicklow, Carleton County, New Brunswick, Canada."
+            "John DeMerchant (1792–1867) of Wicklow, Carleton County, New Brunswick, was married to Levina (Jenson/Ginson) and is buried at Pomphrey Cemetery in Wicklow.",
+            "He and Levina were the parents of George F. DeMerchant (1819–1905): George's 1905 Maine death certificate, as quoted on Find a Grave, names his father as \"John DeMerchant\" and his mother as \"Jensen.\" Whether John was the son of the Loyalist John Cuffman DeMerchant has not been confirmed by a primary record, so that earlier link is not claimed."
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832682804) — awaiting primary vital-record verification."
+            "George F. DeMerchant's Maine death certificate (died 19 Oct 1905, Limestone), as quoted on Find a Grave memorial #120174437, which names his father as \"John DeMerchant\" and his mother as \"Jensen\"",
+            "Find a Grave memorial #141669813 (Pomphrey Cemetery, Wicklow, NB)",
+            "Ancestry family tree (Person ID 222832682804), corroborated by the death-certificate transcription above"
           ],
-          "spouseId": "levina-louise-jenson"
+          "spouseId": "levina-louise-jenson",
+          "burial": "Pomphrey Cemetery, Wicklow, Carleton County, New Brunswick"
         },
         "levina-louise-jenson": {
           "id": "levina-louise-jenson",
@@ -1888,17 +1901,20 @@ export const kelseyConfig = {
           "generationLabel": "4× Great-grandparents",
           "relationLabel": "4× Great-grandparents · Father's Side (Gallagher / Bowe)",
           "living": false,
-          "confidence": "hint",
+          "confidence": "published",
           "years": "1794 – 1871",
           "datesLine": "1794 – 1871",
           "shortPlace": "Brighton, Canada",
           "birth": "20 Nov 1794 · Brighton, Carleton, Canada",
           "death": "aft 1871 · Wicklow, Carleton, New Brunswick, Canada",
           "bio": [
-            "Levina Louise Jenson was born 20 Nov 1794 · Brighton, Carleton, Canada and died aft 1871 · Wicklow, Carleton, New Brunswick, Canada."
+            "Levina Louise Jenson (also recorded as Ginson or Jinson), born 20 Nov 1794 in Brighton, Carleton County, New Brunswick, married John DeMerchant on 1 March 1815 and was living in Wicklow after 1871.",
+            "She was the mother of George F. DeMerchant (1819–1905): George's 1905 Maine death certificate, as quoted on Find a Grave, names his mother as \"Jensen.\""
           ],
           "sources": [
-            "Ancestry family tree hint (Person ID 222832682812) — awaiting primary vital-record verification."
+            "George F. DeMerchant's Maine death certificate (died 19 Oct 1905, Limestone), as quoted on Find a Grave memorial #120174437, which names his father as \"John DeMerchant\" and his mother as \"Jensen\"",
+            "Carleton County genealogy site, Levina Ginson (I17356): marriage 1 Mar 1815, Connell, NB",
+            "Ancestry family tree (Person ID 222832682812), corroborated by the death-certificate transcription above"
           ],
           "spouseId": "john-demerchant"
         },
@@ -3552,7 +3568,17 @@ export const kelseyConfig = {
             "Vital Records of Amesbury & Salisbury, Massachusetts; WikiTree (Colby-316 & Colby-38).",
             "Ancestry Family Tree (Person ID 222832716338)."
           ],
-          "spouseId": "william-h-osgood"
+          "spouseId": "william-h-osgood",
+          "photo": {
+            "src": "images/macy-colby-house.jpg",
+            "alt": "The Macy-Colby House, a dark red 17th-century saltbox-style house with a central chimney and a red front door marked 1654, in Amesbury, Massachusetts",
+            "caption": "The Macy-Colby House, 257 Main Street, Amesbury, Massachusetts, the 1650s homestead of Amesbury founder Anthony Colby, Hannah Colby's grandfather. Photo: Daderot, Wikimedia Commons, CC BY-SA 3.0 (resized)."
+          },
+          "callout": {
+            "text": "See the Macy-Colby House at 257 Main Street, Amesbury, Massachusetts, on the map.",
+            "href": "https://www.google.com/maps/search/?api=1&query=Macy-Colby+House+257+Main+St+Amesbury+MA",
+            "label": "View on Google Maps"
+          }
         },
         "william-james-osgood-jr": {
           "id": "william-james-osgood-jr",

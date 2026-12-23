@@ -1545,3 +1545,25 @@ body.tree-page {
   font-size: 13px;
   color: var(--straw, #e8c98a);
 }
+
+/* Person photo (detail panel) */
+.detail-photo {
+  margin: 16px 0 4px;
+  max-width: 640px;
+}
+.detail-photo a { display: block; }
+.detail-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid rgba(224, 177, 92, 0.35);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.detail-photo figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--straw, #e8c98a);
+  opacity: 0.9;
+}

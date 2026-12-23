@@ -872,6 +872,21 @@ export function initFamilyTree(config) {
         "</a></div>"
       : "";
 
+    const assetUrl = (src) =>
+      /^(https?:)?\//.test(src) || src.startsWith("data:")
+        ? src
+        : import.meta.env.BASE_URL.replace(/\/?$/, "/") + src.replace(/^\.?\//, "");
+
+    const photoHtml =
+      !person.living && person.photo && person.photo.src
+        ? '<figure class="detail-photo">' +
+          '<a href="' + escapeHtml(assetUrl(person.photo.src)) + '" target="_blank" rel="noopener">' +
+          '<img src="' + escapeHtml(assetUrl(person.photo.src)) + '" alt="' + escapeHtml(person.photo.alt || person.name) + '" loading="lazy" decoding="async">' +
+          "</a>" +
+          (person.photo.caption ? "<figcaption>" + escapeHtml(person.photo.caption) + "</figcaption>" : "") +
+          "</figure>"
+        : "";
+
     const factsHtml = facts.length
       ? '<dl class="facts">' +
         facts
@@ -975,6 +990,7 @@ export function initFamilyTree(config) {
       '<div class="detail-grid">' +
       '<div class="detail-bio">' +
       bioParas +
+      photoHtml +
       storyHtml +
       calloutHtml +
       timelineHtml +
