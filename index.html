@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#100e0c" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="noindex" />
+    <meta
+      name="description"
+      content="Interactive family tree of the Gallagher, Bowe, Renkiewicz, and Boucher lines — confirmed records, stories, and sources."
+    />
+    <title>Gallagher &amp; Renkiewicz Family Tree</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23100e0c' width='32' height='32' rx='8'/%3E%3Ccircle fill='%23e0b15c' cx='16' cy='16' r='5'/%3E%3C/svg%3E"
+    />
+  </head>
+  <body class="tree-page">
+    <a class="skip" href="#tree-main">Skip to the family tree</a>
+
+    <header class="hero">
+      <p class="eyebrow">Family history · Interactive pedigree</p>
+      <h1>Gallagher &amp; Renkiewicz Family Tree</h1>
+      <p class="lede">
+        Switch between <strong>Mother’s Side (Renkiewicz / Boucher)</strong> and <strong>Father’s Side (Gallagher / Bowe)</strong>,
+        then select any person on the tree to read their confirmed dates, places, stories, and records below.
+      </p>
+
+      <div class="toggle-wrap">
+        <div id="branch-tabs" class="segmented" role="tablist" aria-label="Choose a family branch"></div>
+        <ul class="legend" aria-label="Record legend">
+          <li><span class="dot dot-verified"></span> Verified record</li>
+          <li><span class="dot dot-published"></span> Published / cemetery</li>
+          <li><span class="dot dot-hint"></span> Ancestry tree hint</li>
+          <li><span class="dot-military">★</span> Military service</li>
+        </ul>
+      </div>
+    </header>
+
+    <main id="tree-main">
+      <section class="tree-section" aria-label="Interactive family tree">
+        <div class="tree-frame">
+          <div class="tree-bar">
+            <h2 id="tree-branch-title" class="tree-bar-title">Renkiewicz &amp; Boucher Ancestry</h2>
+            <p class="tree-bar-hint">Tap or click any card · Scroll sideways for earlier generations</p>
+          </div>
+          <div class="tree-scroll">
+            <div id="tree-canvas"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="detail-window" class="detail-section" aria-live="polite" aria-label="Selected person details"></section>
+
+      <section id="history-section" class="history-section" aria-labelledby="history-heading"></section>
+    </main>
+
+    <footer class="foot">
+      <span>Compiled from vital records, U.S. censuses, military archives &amp; cemetery records. Living family members shown by name only.</span>
+    </footer>
+
+    <script type="module" src="./src/tree-kelsey.js"></script>
+  </body>
+</html>
