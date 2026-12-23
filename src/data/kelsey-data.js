@@ -1027,6 +1027,38 @@ export const kelseyConfig = {
           "text": "Through Margaret Cyr (confirmed daughter of François and Ellen Cyr via the 1860 Van Buren census and 1897 Maine death record), Kelsey descends from Jean-Baptiste “dit Croc” Cyr (1708–1785) and Marguerite Cormier (1718–1792) of Beaubassin, Acadia—whose descendants fled the 1755 Grand Dérangement to help found Madawaska, and who are also direct ancestors on William’s tree.",
           "personId": "jean-baptiste-cyr-dit-croc",
           "personLabel": "Jean-Baptiste Cyr"
+        },
+        {
+          "era": "1640 – 1751",
+          "confidence": "verified",
+          "title": "William Osgood & Salisbury’s Original 1640 Proprietors",
+          "text": "Both William James Osgood Jr. (1648–1729) and his nephew William H. Osgood (1673–1751) descend directly from William Osgood (1609–1700), one of the original 1640 proprietors and founders of Salisbury, Massachusetts—giving this tree three separate lines back to the early Essex County pioneer (through his twin sons William Jr. and John, and his daughter Mary Osgood Currier).",
+          "personId": "william-james-osgood-jr",
+          "personLabel": "William James Osgood Jr."
+        },
+        {
+          "era": "1629 – 1708",
+          "confidence": "verified",
+          "title": "The Dalton Line: Hampton’s Royal Councilor to Frontier Haverhill",
+          "text": "Samuel Dalton (1656–1708) was the son of Hon. Samuel Dalton (1629–1681)—Hampton town clerk, magistrate, deputy to the General Court, and member of the Royal Council of New Hampshire—and grandson of early Hampton pioneer Philemon Dalton. His 1683 marriage to Dorothy Swan placed the family in frontier Haverhill, Massachusetts during King William’s and Queen Anne’s Wars.",
+          "personId": "samuel-dalton",
+          "personLabel": "Samuel Dalton"
+        },
+        {
+          "era": "1630 – 1752",
+          "confidence": "verified",
+          "title": "Anthony Colby & the Founding of Salisbury and Amesbury",
+          "text": "Hannah Colby (1674–1752) of Amesbury was the granddaughter of Anthony Colby (bef. 1605–1661), an early 1630s Massachusetts Bay colonist who became one of the original founders of Salisbury and Amesbury—where his 1650s homestead, the Macy-Colby House, still stands today.",
+          "personId": "hannah-colby",
+          "personLabel": "Hannah Colby"
+        },
+        {
+          "era": "1680 – 1754",
+          "confidence": "published",
+          "title": "From Beverly’s Woodbury Heartland & London to Salisbury",
+          "text": "Susannah Woodbury (1687–1754) was born in Beverly, Essex County—the coastal community settled by the Woodbury “Old Planters” of Cape Ann and Salem (1624–1628)—and married London-born immigrant Johannes James Herbert (1680–1750), settling with him in Salisbury, Massachusetts.",
+          "personId": "susannah-woodbury",
+          "personLabel": "Susannah Woodbury"
         }
       ],
       "people": {
@@ -2554,7 +2586,9 @@ export const kelseyConfig = {
             "North America, Family Histories, 1500-2000"
           ],
           "spouseId": "ebenezer-currier",
-          "marriage": "8 December 1713 · Salisbury, Mass"
+          "marriage": "8 December 1713 · Salisbury, Mass",
+          "fatherId": "william-h-osgood",
+          "motherId": "hannah-colby"
         },
         "abigail-dalton-osgood": {
           "id": "abigail-dalton-osgood",
@@ -2575,7 +2609,9 @@ export const kelseyConfig = {
           "sources": [
             "Ancestry family tree hint (Person ID 222832709072) — awaiting primary vital-record verification."
           ],
-          "spouseId": "enoch-osgood-currier"
+          "spouseId": "enoch-osgood-currier",
+          "fatherId": "richard-ambrose-osgood",
+          "motherId": "hannah-dalton"
         },
         "rebecca-increase-morrill": {
           "id": "rebecca-increase-morrill",
@@ -2794,7 +2830,9 @@ export const kelseyConfig = {
             "Ancestry family tree hint (Person ID 222832709180) — awaiting primary vital-record verification."
           ],
           "spouseId": "increase-william-pillsbury-morrill",
-          "marriage": "3 November 1744 · Salisbury, Essex, Massachusetts"
+          "marriage": "3 November 1744 · Salisbury, Essex, Massachusetts",
+          "fatherId": "johannes-james-herbert",
+          "motherId": "susannah-woodbury"
         },
         "robert-snell-tuttle": {
           "id": "robert-snell-tuttle",
@@ -3372,6 +3410,251 @@ export const kelseyConfig = {
           ],
           "spouseId": "david-wheaton",
           "marriage": "1822 · Westmoreland, New Brunswick"
+        },
+        "richard-ambrose-osgood": {
+          "id": "richard-ambrose-osgood",
+          "name": "Richard Osgood",
+          "shortName": "Richard Osgood",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1686 – 1747",
+          "datesLine": "1686 – 1747",
+          "shortPlace": "Salisbury, MA",
+          "birth": "13 January 1686 · Salisbury, Essex County, Massachusetts",
+          "death": "23 July 1747 · Salisbury, Essex County, Massachusetts",
+          "bio": [
+            "Born in Salisbury, Massachusetts to William James Osgood Jr. and Abigail Ambrose, Richard Osgood was a grandson of original 1640 Salisbury proprietor William Osgood (1609–1700).",
+            "He married Hannah Dalton of Haverhill and raised his family in Salisbury."
+          ],
+          "sources": [
+            "Vital Records of Salisbury, Massachusetts; Hoyt, The Old Families of Salisbury and Amesbury.",
+            "WikiTree (Osgood-110) & Ancestry Family Tree (Person ID 222832716347)."
+          ],
+          "spouseId": "hannah-dalton",
+          "fatherId": "william-james-osgood-jr",
+          "motherId": "abigail-ambrose"
+        },
+        "hannah-dalton": {
+          "id": "hannah-dalton",
+          "name": "Hannah Dalton",
+          "shortName": "Hannah Dalton",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1684 – 1749",
+          "datesLine": "1684 – 1749",
+          "shortPlace": "Haverhill → Salisbury, MA",
+          "birth": "18 November 1684 · Haverhill, Essex County, Massachusetts",
+          "death": "1749 (or 23 July 1747) · Salisbury, Essex County, Massachusetts",
+          "bio": [
+            "Daughter of Samuel Dalton and Dorothy Swan of Haverhill, and granddaughter of Hon. Samuel Dalton of Hampton, New Hampshire, Hannah Dalton married Richard Osgood and settled in Salisbury, Massachusetts."
+          ],
+          "sources": [
+            "Vital Records of Haverhill & Salisbury, Massachusetts; WikiTree (Swan-874).",
+            "Ancestry Family Tree (Person ID 222832716355)."
+          ],
+          "spouseId": "richard-ambrose-osgood",
+          "fatherId": "samuel-dalton",
+          "motherId": "dorothy-swan"
+        },
+        "johannes-james-herbert": {
+          "id": "johannes-james-herbert",
+          "name": "Johannes James Herbert",
+          "shortName": "Johannes J. Herbert",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "published",
+          "years": "1680 – 1750",
+          "datesLine": "1680 – 1750",
+          "shortPlace": "London, England → Salisbury, MA",
+          "birth": "1680 · London, England",
+          "death": "1750 · Salisbury, Essex County, Massachusetts",
+          "bio": [
+            "Born in London, England around 1680, Johannes (John) James Herbert immigrated to colonial Massachusetts, married Beverly-born Susannah Woodbury, and settled in Salisbury, Essex County."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716365) & Essex County vital records."
+          ],
+          "spouseId": "susannah-woodbury"
+        },
+        "susannah-woodbury": {
+          "id": "susannah-woodbury",
+          "name": "Susannah Woodbury",
+          "shortName": "Susannah Woodbury",
+          "generationLabel": "7× Great-grandparents",
+          "relationLabel": "7× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "published",
+          "years": "1687 – 1754",
+          "datesLine": "1687 – 1754",
+          "shortPlace": "Beverly → Salisbury, MA",
+          "birth": "11 May 1687 · Beverly, Essex County, Massachusetts",
+          "death": "26 December 1754 · Salisbury, Essex County, Massachusetts",
+          "bio": [
+            "Born in Beverly, Massachusetts—the Essex County coastal town settled by the Woodbury 'Old Planters' of Cape Ann and Salem (1624–1628)—Susannah Woodbury married London-born Johannes James Herbert and lived in Salisbury until her death in 1754."
+          ],
+          "sources": [
+            "Ancestry Family Tree (Person ID 222832716377) & Essex County vital records."
+          ],
+          "spouseId": "johannes-james-herbert"
+        },
+        "william-h-osgood": {
+          "id": "william-h-osgood",
+          "name": "William H. Osgood",
+          "shortName": "William H. Osgood",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1673 – 1751",
+          "datesLine": "1673 – 1751",
+          "shortPlace": "Amesbury / Salisbury, MA",
+          "birth": "30 July 1673 · Salisbury / Amesbury, Essex County, Massachusetts",
+          "death": "13 January 1751 · Salisbury, Essex County, Massachusetts",
+          "marriage": "8 June 1693 · Amesbury, Essex County, Massachusetts (Hannah Colby)",
+          "bio": [
+            "Son of John Osgood and Mary Stevens, and grandson of original 1640 Salisbury founder William Osgood (1609–1700), William H. Osgood was a first cousin of Richard Osgood and nephew of William James Osgood Jr. on another branch of this tree.",
+            "He married Hannah Colby at Amesbury on 8 June 1693 and lived in Salisbury until his death at age 77."
+          ],
+          "sources": [
+            "Vital Records of Salisbury & Amesbury, Massachusetts; Hoyt, The Old Families of Salisbury and Amesbury.",
+            "WikiTree (Osgood-108) & Ancestry Family Tree (Person ID 222832716294)."
+          ],
+          "spouseId": "hannah-colby"
+        },
+        "hannah-colby": {
+          "id": "hannah-colby",
+          "name": "Hannah Colby",
+          "shortName": "Hannah Colby",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1674 – 1752",
+          "datesLine": "1674 – 1752",
+          "shortPlace": "Amesbury → Salisbury, MA",
+          "birth": "30 May 1674 · Amesbury, Essex County, Massachusetts",
+          "death": "13 January 1751/52 · Salisbury, Essex County, Massachusetts",
+          "marriage": "8 June 1693 · Amesbury, Essex County, Massachusetts (William H. Osgood)",
+          "bio": [
+            "Daughter of John Colby and Frances Hoyt, Hannah Colby was a granddaughter of Anthony Colby (bef. 1605–1661), an early 1630s Massachusetts Bay colonist and one of the original founders of Salisbury and Amesbury.",
+            "She married William H. Osgood at Amesbury on 8 June 1693 and raised nine children in Salisbury."
+          ],
+          "highlight": {
+            "label": "Granddaughter of Amesbury founder Anthony Colby",
+            "text": "Direct granddaughter of Anthony Colby (bef. 1605–1661), early Massachusetts Bay colonist and founder of Salisbury and Amesbury, whose 1650s Macy-Colby House still stands."
+          },
+          "sources": [
+            "Vital Records of Amesbury & Salisbury, Massachusetts; WikiTree (Colby-316 & Colby-38).",
+            "Ancestry Family Tree (Person ID 222832716338)."
+          ],
+          "spouseId": "william-h-osgood"
+        },
+        "william-james-osgood-jr": {
+          "id": "william-james-osgood-jr",
+          "name": "William James Osgood Jr.",
+          "shortName": "William J. Osgood Jr.",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1648 – 1729",
+          "datesLine": "1648 – 1729",
+          "shortPlace": "Salisbury, MA",
+          "birth": "8 October 1648 · Salisbury, Essex County, Massachusetts Bay Colony",
+          "death": "29 March 1729 · Salisbury, Essex County, Massachusetts",
+          "marriage": "October 1672 · Salisbury, Massachusetts Bay Colony (Abigail Ambrose)",
+          "bio": [
+            "Born in Salisbury as a twin of John Osgood, William James Osgood Jr. was the son of William Osgood (1609–1700), one of the original 1640 proprietors and founders of Salisbury, Massachusetts—and a brother of Mary (Osgood) Currier, who also appears on this tree.",
+            "He married Abigail Ambrose in October 1672 and lived to age 80 in Salisbury."
+          ],
+          "highlight": {
+            "label": "Son of 1640 Salisbury founder William Osgood",
+            "text": "Twin son of William Osgood (1609–1700), one of Salisbury's original 1640 proprietors—a founder from whom this tree descends along three separate lines."
+          },
+          "sources": [
+            "Vital Records of Salisbury, Massachusetts; Hoyt, The Old Families of Salisbury and Amesbury.",
+            "WikiTree (Osgood-110) & Ancestry Family Tree (Person ID 222832716405)."
+          ],
+          "spouseId": "abigail-ambrose"
+        },
+        "abigail-ambrose": {
+          "id": "abigail-ambrose",
+          "name": "Abigail Ambrose",
+          "shortName": "Abigail Ambrose",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1654 – 1715",
+          "datesLine": "1654 – 1715",
+          "shortPlace": "Boston → Salisbury, MA",
+          "birth": "28 December 1654 · Boston, Suffolk County, Massachusetts Bay Colony",
+          "death": "30 January 1715 · Salisbury, Essex County, Massachusetts",
+          "marriage": "October 1672 · Salisbury, Massachusetts Bay Colony (William James Osgood Jr.)",
+          "bio": [
+            "Born in Boston in December 1654, Abigail Ambrose married William James Osgood Jr. in Salisbury in October 1672 and raised eight children there."
+          ],
+          "sources": [
+            "Vital Records of Boston & Salisbury, Massachusetts; WikiTree (Osgood-110).",
+            "Ancestry Family Tree (Person ID 222832716414)."
+          ],
+          "spouseId": "william-james-osgood-jr"
+        },
+        "samuel-dalton": {
+          "id": "samuel-dalton",
+          "name": "Samuel Dalton",
+          "shortName": "Samuel Dalton",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1656 – 1708",
+          "datesLine": "1656 – 1708",
+          "shortPlace": "Hampton, NH → Haverhill, MA",
+          "birth": "19 September 1656 · Hampton, Rockingham County, New Hampshire",
+          "death": "23 August 1708 · Haverhill, Essex County, Massachusetts",
+          "marriage": "23 November 1683 · Haverhill, Essex County, Massachusetts (Dorothy Swan)",
+          "bio": [
+            "Born in Hampton, New Hampshire, Samuel Dalton was the son of Hon. Samuel Dalton (1629–1681)—who served as Hampton town clerk, magistrate, deputy to the General Court, and member of the Royal Council of New Hampshire—and grandson of early Dedham and Hampton pioneer Philemon Dalton.",
+            "He married Dorothy Swan in Haverhill, Massachusetts on 23 November 1683 and lived in the Merrimack Valley frontier town until his death in August 1708."
+          ],
+          "highlight": {
+            "label": "Son of NH Royal Councilor Hon. Samuel Dalton",
+            "text": "Son of Hon. Samuel Dalton (1629–1681), Hampton town clerk, magistrate, and Royal Councilor of New Hampshire; settled in frontier Haverhill, Massachusetts."
+          },
+          "sources": [
+            "Dow, History of the Town of Hampton, New Hampshire; Vital Records of Haverhill, Massachusetts.",
+            "WikiTree (Dalton-115 & Swan-874) & Ancestry Family Tree (Person ID 222832716431)."
+          ],
+          "spouseId": "dorothy-swan"
+        },
+        "dorothy-swan": {
+          "id": "dorothy-swan",
+          "name": "Dorothy Swan",
+          "shortName": "Dorothy Swan",
+          "generationLabel": "8× Great-grandparents",
+          "relationLabel": "8× Great-grandparents · Father's Side (Gallagher / Bowe)",
+          "living": false,
+          "confidence": "verified",
+          "years": "1666 – 1700",
+          "datesLine": "1666 – 1700",
+          "shortPlace": "Haverhill, MA",
+          "birth": "8 November 1666 · Haverhill, Essex County, Massachusetts Bay Colony",
+          "death": "21 October 1700 · Haverhill, Essex County, Massachusetts",
+          "marriage": "23 November 1683 · Haverhill, Essex County, Massachusetts (Samuel Dalton)",
+          "bio": [
+            "Daughter of Yorkshire-born colonists Robert Swan and Elizabeth Acy, Dorothy Swan was born in Haverhill, Massachusetts in 1666, married Samuel Dalton there in 1683 at age 17, and lived in Haverhill through the frontier upheavals of King William's War."
+          ],
+          "sources": [
+            "Vital Records of Haverhill, Massachusetts; WikiTree (Swan-874).",
+            "Ancestry Family Tree (Person ID 222832716449)."
+          ],
+          "spouseId": "samuel-dalton"
         }
       }
     }
