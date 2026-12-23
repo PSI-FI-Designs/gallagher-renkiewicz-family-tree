@@ -1347,3 +1347,201 @@ body.tree-page {
     gap: 2px;
   }
 }
+
+
+/* ==========================================================================
+   Tightened layout: compact tree window anchored on the root, tighter spacing
+   ========================================================================== */
+.tree-scroll {
+  overflow: auto;
+  max-height: 78vh;
+  padding: 12px 14px 14px;
+  overscroll-behavior-x: contain;
+}
+
+/* The stage is sized to the SCALED tree; clip the unscaled layout box so the
+   scroll area never extends into empty space beyond the visible tree. */
+.tree-zoom-stage {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.pedigree-root {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+.pedigree-parents {
+  gap: 5px;
+  margin-left: 16px;
+  padding-left: 16px;
+}
+
+.pedigree-branch.has-parents > .pedigree-node-col::after {
+  right: -16px;
+  width: 16px;
+}
+
+.pedigree-parent-row::before,
+.pedigree-parent-row::after {
+  left: -16px;
+}
+
+.pedigree-parent-row::before {
+  width: 16px;
+}
+
+.pedigree-parent-row:first-child::after { bottom: -3px; }
+.pedigree-parent-row:last-child::after { top: -3px; }
+
+.p-card-wrap { gap: 5px; }
+
+/* Page-level vertical rhythm */
+.hero {
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+.hero .eyebrow { margin-top: 6px !important; }
+.tree-page h1 { margin-top: 4px !important; }
+.lede { margin-top: 8px !important; }
+.toggle-wrap { margin-top: 12px; gap: 10px; }
+.tree-section { margin-top: 12px; }
+.tree-bar { padding: 9px 14px; }
+.detail-section { margin-top: 14px; }
+.history-section { margin-top: 16px; }
+.foot { margin-top: 20px; }
+
+@media (max-width: 780px) {
+  .tree-scroll { padding: 10px 10px 12px; }
+  .detail-card { padding: 16px 14px 16px; }
+  .history-frame { padding: 16px 14px 16px; }
+}
+
+@media (max-width: 680px) {
+  .tree-scroll {
+    padding: 10px 10px 12px;
+    max-height: 70vh;
+  }
+  .tree-bar { padding: 8px 12px; }
+  .toggle-wrap { margin-top: 10px; }
+  .hero { padding-top: max(10px, env(safe-area-inset-top)); }
+}
+
+
+
+/* ==========================================================================
+   Contour-packed pedigree: absolutely positioned compact nodes + SVG elbows
+   ========================================================================== */
+.pedigree-root {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: block;
+  min-width: 0;
+}
+
+.p-node {
+  position: absolute;
+  display: block;
+}
+
+.tree-links {
+  position: absolute;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.tree-links path {
+  fill: none;
+  stroke: var(--connector, rgba(224, 177, 92, 0.34));
+  stroke-width: 1.5;
+  shape-rendering: crispEdges;
+}
+
+.p-card-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.p-card,
+.p-card.is-root {
+  width: 188px;
+  min-height: 56px;
+  padding: 6px 9px;
+  border-radius: 10px;
+}
+
+.p-card-top { margin-bottom: 1px; }
+
+.p-name {
+  font-size: 15.5px;
+  line-height: 1.08;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.p-meta {
+  margin-top: 2px;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.p-place {
+  margin-top: 1px;
+  font-size: 10.5px;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.expand-pill {
+  min-width: 28px;
+  height: 22px;
+  padding: 0 7px;
+  font-size: 11px;
+}
+
+/* Desktop mouse drag-to-pan */
+@media (hover: hover) and (pointer: fine) {
+  .tree-scroll { cursor: grab; }
+  .tree-scroll .p-card { cursor: pointer; }
+  .tree-scroll.is-panning,
+  .tree-scroll.is-panning * { cursor: grabbing !important; user-select: none; }
+}
+
+@media (max-width: 680px) {
+  .p-card,
+  .p-card.is-root {
+    width: 172px;
+    min-height: 54px;
+    padding: 6px 8px;
+  }
+  .p-name { font-size: 15px; }
+}
+
+/* Historical story marker on tree cards + detail story callout */
+.p-story {
+  font-size: 9px;
+  line-height: 1;
+  color: var(--gold, #e0b15c);
+  opacity: 0.95;
+}
+.legend .p-story { font-size: 10px; }
+.detail-callout.detail-story {
+  border-color: rgba(224, 177, 92, 0.5);
+  border-left: 3px solid var(--gold, #e0b15c);
+  background: linear-gradient(160deg, rgba(224, 177, 92, 0.12), rgba(224, 177, 92, 0.05));
+}
+.detail-story + .detail-story { margin-top: 10px; }
+.detail-story-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--straw, #e8c98a);
+}
