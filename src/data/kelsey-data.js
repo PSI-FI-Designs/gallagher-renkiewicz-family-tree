@@ -234,7 +234,12 @@ export const kelseyConfig = {
             "Cemetery & Connecticut family records",
             "U.S., Find a Grave® Index, 1600s-Current"
           ],
-          "burial": "Meriden, New Haven County, Connecticut"
+          "burial": "Meriden, New Haven County, Connecticut",
+          "photo": {
+            "src": "images/meriden-saint-stanislaus-church.jpg",
+            "alt": "Saint Stanislaus Church, a red-brick Romanesque church with a tall square tower topped by a cross, in Meriden, Connecticut",
+            "caption": "Saint Stanislaus Church, Meriden, Connecticut, the historic Polish parish church of the city where Thomas Renkiewicz settled. Photo: MDSRóg, Wikimedia Commons, CC BY 3.0 (resized)."
+          }
         },
         "katherine-renkiewicz": {
           "id": "katherine-renkiewicz",
@@ -388,7 +393,12 @@ export const kelseyConfig = {
             "Quebec parish transcriptions (NosOrigines)"
           ],
           "fatherId": "francois-xavier-boucher",
-          "motherId": "sophie-lavoie"
+          "motherId": "sophie-lavoie",
+          "photo": {
+            "src": "images/woonsocket-precious-blood-church.jpg",
+            "alt": "Precious Blood Church, a red-brick Gothic Revival church with a tall clock tower topped by a green copper spire, in Woonsocket, Rhode Island",
+            "caption": "Precious Blood Church (L'Église du Précieux Sang), Woonsocket, Rhode Island, the parish where Jean-Baptiste Boucher married Arzelie Benoit in 1876. Photo: eli.sutcliffe, Wikimedia Commons, CC BY-SA 4.0 (resized)."
+          }
         },
         "arzelie-benoit": {
           "id": "arzelie-benoit",
@@ -1363,7 +1373,12 @@ export const kelseyConfig = {
             "Maine death certificate (19 Oct 1905, Limestone), as quoted on Find a Grave memorial #120174437"
           ],
           "fatherId": "john-demerchant",
-          "motherId": "levina-louise-jenson"
+          "motherId": "levina-louise-jenson",
+          "photo": {
+            "src": "images/caribou-starch-factory-1940.jpg",
+            "alt": "Trucks loaded with barrels parked outside a brown wooden building marked CARIBOU, with farmers standing by a truck and a train steaming in the distance, October 1940",
+            "caption": "Trucks at a starch factory in Caribou, Aroostook County, Maine, October 1940—the town where George F. DeMerchant died in 1905 and is buried. Photo: Jack Delano, Library of Congress, public domain (resized)."
+          }
         },
         "zilpha-anderson": {
           "id": "zilpha-anderson",
@@ -1715,7 +1730,12 @@ export const kelseyConfig = {
               "place": "Conyngham, Columbia, Pennsylvania",
               "detail": "Student · Son · Single"
             }
-          ]
+          ],
+          "photo": {
+            "src": "images/mount-carmel-oak-street.jpg",
+            "alt": "Vintage linen postcard titled Oak Street, Mt. Carmel, Pa., showing a downtown street lined with brick storefronts and 1930s–1940s automobiles",
+            "caption": "Postcard of Oak Street, Mount Carmel, Pennsylvania, circa 1930–1945, the coal-region town where William Eroh and his family lived in the 1920 census. Postcard: Tichnor Brothers collection, Boston Public Library, public domain (resized)."
+          }
         },
         "elizabeth-thirloway": {
           "id": "elizabeth-thirloway",
@@ -1892,7 +1912,12 @@ export const kelseyConfig = {
             "Ancestry family tree (Person ID 222832682804), corroborated by the death-certificate transcription above"
           ],
           "spouseId": "levina-louise-jenson",
-          "burial": "Pomphrey Cemetery, Wicklow, Carleton County, New Brunswick"
+          "burial": "Pomphrey Cemetery, Wicklow, Carleton County, New Brunswick",
+          "photo": {
+            "src": "images/saint-john-river-florenceville.jpg",
+            "alt": "The Saint John River with a grassy dike and lamp post in the foreground and the Hugh John Flemming Bridge in the distance, at Florenceville-Bristol, New Brunswick",
+            "caption": "The Saint John River and the Hugh John Flemming Bridge at Florenceville-Bristol, New Brunswick, in the Saint John River valley region where John DeMerchant (1792–1867) lived. Photo: Nicole Bratt, Wikimedia Commons, CC BY-SA 2.0 (resized)."
+          }
         },
         "levina-louise-jenson": {
           "id": "levina-louise-jenson",
@@ -3516,7 +3541,12 @@ export const kelseyConfig = {
           "sources": [
             "Ancestry Family Tree (Person ID 222832716377) & Essex County vital records."
           ],
-          "spouseId": "johannes-james-herbert"
+          "spouseId": "johannes-james-herbert",
+          "photo": {
+            "src": "images/beverly-balch-house.jpg",
+            "alt": "The John Balch House, a dark red 17th-century wooden house with a steep gable and diamond-pane windows, in Beverly, Massachusetts",
+            "caption": "The John Balch House, Beverly, Massachusetts—an Old Planters landmark in Beverly, the town where Susannah Woodbury was born in 1687; it is not a Woodbury family house. Photo: Daderot, Wikimedia Commons, CC BY-SA 3.0 (resized)."
+          }
         },
         "william-h-osgood": {
           "id": "william-h-osgood",
@@ -3606,7 +3636,12 @@ export const kelseyConfig = {
             "Vital Records of Salisbury, Massachusetts; Hoyt, The Old Families of Salisbury and Amesbury.",
             "WikiTree (Osgood-110) & Ancestry Family Tree (Person ID 222832716405)."
           ],
-          "spouseId": "abigail-ambrose"
+          "spouseId": "abigail-ambrose",
+          "photo": {
+            "src": "images/salisbury-east-parish-meeting-house.jpg",
+            "alt": "The East Parish Meeting House, a white wooden church with a tall clock tower and cupola, on a street corner in Salisbury, Massachusetts",
+            "caption": "The East Parish Meeting House, Salisbury, Massachusetts, built in 1834—a later landmark of the town where William James Osgood Jr. lived his whole life (1648–1729). Photo: John Phelan, Wikimedia Commons, CC BY-SA 3.0 (resized)."
+          }
         },
         "abigail-ambrose": {
           "id": "abigail-ambrose",
@@ -3657,7 +3692,12 @@ export const kelseyConfig = {
             "Dow, History of the Town of Hampton, New Hampshire; Vital Records of Haverhill, Massachusetts.",
             "WikiTree (Dalton-115 & Swan-874) & Ancestry Family Tree (Person ID 222832716431)."
           ],
-          "spouseId": "dorothy-swan"
+          "spouseId": "dorothy-swan",
+          "photo": {
+            "src": "images/hampton-lamprey-homestead.jpg",
+            "alt": "The Reuben Lamprey Homestead, a large white two-story colonial house with a side ell and columned porch, in the snow in Hampton, New Hampshire",
+            "caption": "The Reuben Lamprey Homestead in Hampton, New Hampshire—a surviving historic Hampton homestead shown as a glimpse of Samuel Dalton's birthplace; it is not a Dalton family house. Photo: Magicpiano, Wikimedia Commons, CC BY-SA 4.0."
+          }
         },
         "dorothy-swan": {
           "id": "dorothy-swan",
